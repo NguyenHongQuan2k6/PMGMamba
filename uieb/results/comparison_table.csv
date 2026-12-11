@@ -1,0 +1,7 @@
+,PSNR,PSNR,PSNR,SSIM,SSIM,SSIM
+Tập,valid,test,Δ test so với Baseline,valid,test,Δ test so với Baseline
+Phương pháp,,,,,,
+Baseline,25.4953,24.4867,0.0,0.9266,0.9231,0.0
+Baseline + TTA,25.7493,24.6553,0.1686,0.9337,0.9295,0.0064
+Improved (EMA+Aug),25.5529,24.9718,0.4851,0.9264,0.9265,0.0035
+Improved (EMA+Aug) + TTA,25.755,25.0852,0.5985,0.9333,0.9325,0.0094

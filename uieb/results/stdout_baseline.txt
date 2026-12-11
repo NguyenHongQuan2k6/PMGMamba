@@ -1,0 +1,482 @@
+Namespace(model_name='PMGMamba', gpu=0, mode='train', data_dir='/kaggle/working/UIEB', batch_size=4, learning_rate=0.0004, weight_decay=0, num_epoch=120, print_freq=100, num_worker=2, save_freq=1, valid_freq=1, resume='', test_model='/home/students/doctor/2024/tanzj/PycharmProject/underwater/AAAI/test/Checkpoints/PMGMamba/Best.pkl', save_image=True, save_path='result', model_save_dir='Checkpoints/PMGMamba')
+Total network parameters (excluding idr): 4.61M
+
+==> Name PMGMamba, Epoch 1, previous PSNR = 0.0000, SSIM = 0.0000 in epoch 0
+Epoch: 1 ==> Elapsed time: 2.9571 Total loss: 0.1364 L1 Loss: 0.1099
+PSNR: 19.0961 SSIM: 0.8046
+
+==> Name PMGMamba, Epoch 2, previous PSNR = 19.0961, SSIM = 0.8046 in epoch 1
+Epoch: 2 ==> Elapsed time: 3.0305 Total loss: 0.1156 L1 Loss: 0.0945
+PSNR: 20.1089 SSIM: 0.7587
+
+==> Name PMGMamba, Epoch 3, previous PSNR = 20.1089, SSIM = 0.7587 in epoch 2
+Epoch: 3 ==> Elapsed time: 3.0327 Total loss: 0.1022 L1 Loss: 0.0841
+PSNR: 20.2364 SSIM: 0.8306
+
+==> Name PMGMamba, Epoch 4, previous PSNR = 20.2364, SSIM = 0.8306 in epoch 3
+Epoch: 4 ==> Elapsed time: 3.0329 Total loss: 0.0967 L1 Loss: 0.0808
+PSNR: 20.9015 SSIM: 0.8377
+
+==> Name PMGMamba, Epoch 5, previous PSNR = 20.9015, SSIM = 0.8377 in epoch 4
+Epoch: 5 ==> Elapsed time: 3.0203 Total loss: 0.0893 L1 Loss: 0.0751
+PSNR: 21.9092 SSIM: 0.8664
+
+==> Name PMGMamba, Epoch 6, previous PSNR = 21.9092, SSIM = 0.8664 in epoch 5
+Epoch: 6 ==> Elapsed time: 3.0289 Total loss: 0.0870 L1 Loss: 0.0734
+PSNR: 21.5192 SSIM: 0.8690
+
+==> Name PMGMamba, Epoch 7, previous PSNR = 21.9092, SSIM = 0.8664 in epoch 5
+Epoch: 7 ==> Elapsed time: 3.0255 Total loss: 0.0838 L1 Loss: 0.0708
+PSNR: 21.5558 SSIM: 0.8568
+
+==> Name PMGMamba, Epoch 8, previous PSNR = 21.9092, SSIM = 0.8664 in epoch 5
+Epoch: 8 ==> Elapsed time: 3.0272 Total loss: 0.0830 L1 Loss: 0.0703
+PSNR: 21.7086 SSIM: 0.8722
+
+==> Name PMGMamba, Epoch 9, previous PSNR = 21.9092, SSIM = 0.8664 in epoch 5
+Epoch: 9 ==> Elapsed time: 3.0249 Total loss: 0.0817 L1 Loss: 0.0693
+PSNR: 22.3306 SSIM: 0.8824
+
+==> Name PMGMamba, Epoch 10, previous PSNR = 22.3306, SSIM = 0.8824 in epoch 9
+Epoch: 10 ==> Elapsed time: 3.0361 Total loss: 0.0795 L1 Loss: 0.0675
+PSNR: 22.1097 SSIM: 0.8821
+
+==> Name PMGMamba, Epoch 11, previous PSNR = 22.3306, SSIM = 0.8824 in epoch 9
+Epoch: 11 ==> Elapsed time: 3.0225 Total loss: 0.0776 L1 Loss: 0.0660
+PSNR: 22.6505 SSIM: 0.8888
+
+==> Name PMGMamba, Epoch 12, previous PSNR = 22.6505, SSIM = 0.8888 in epoch 11
+Epoch: 12 ==> Elapsed time: 3.0260 Total loss: 0.0744 L1 Loss: 0.0634
+PSNR: 22.3166 SSIM: 0.8846
+
+==> Name PMGMamba, Epoch 13, previous PSNR = 22.6505, SSIM = 0.8888 in epoch 11
+Epoch: 13 ==> Elapsed time: 3.0274 Total loss: 0.0752 L1 Loss: 0.0641
+PSNR: 22.7562 SSIM: 0.8914
+
+==> Name PMGMamba, Epoch 14, previous PSNR = 22.7562, SSIM = 0.8914 in epoch 13
+Epoch: 14 ==> Elapsed time: 3.0238 Total loss: 0.0727 L1 Loss: 0.0621
+PSNR: 23.3319 SSIM: 0.8948
+
+==> Name PMGMamba, Epoch 15, previous PSNR = 23.3319, SSIM = 0.8948 in epoch 14
+Epoch: 15 ==> Elapsed time: 3.0319 Total loss: 0.0711 L1 Loss: 0.0607
+PSNR: 23.1288 SSIM: 0.8913
+
+==> Name PMGMamba, Epoch 16, previous PSNR = 23.3319, SSIM = 0.8948 in epoch 14
+Epoch: 16 ==> Elapsed time: 3.0268 Total loss: 0.0722 L1 Loss: 0.0619
+PSNR: 23.1551 SSIM: 0.9014
+
+==> Name PMGMamba, Epoch 17, previous PSNR = 23.3319, SSIM = 0.8948 in epoch 14
+Epoch: 17 ==> Elapsed time: 3.0198 Total loss: 0.0710 L1 Loss: 0.0610
+PSNR: 22.7896 SSIM: 0.8970
+
+==> Name PMGMamba, Epoch 18, previous PSNR = 23.3319, SSIM = 0.8948 in epoch 14
+Epoch: 18 ==> Elapsed time: 3.0285 Total loss: 0.0704 L1 Loss: 0.0604
+PSNR: 23.9338 SSIM: 0.9078
+
+==> Name PMGMamba, Epoch 19, previous PSNR = 23.9338, SSIM = 0.9078 in epoch 18
+Epoch: 19 ==> Elapsed time: 3.0375 Total loss: 0.0691 L1 Loss: 0.0595
+PSNR: 22.7875 SSIM: 0.9033
+
+==> Name PMGMamba, Epoch 20, previous PSNR = 23.9338, SSIM = 0.9078 in epoch 18
+Epoch: 20 ==> Elapsed time: 3.0264 Total loss: 0.0688 L1 Loss: 0.0591
+PSNR: 22.7632 SSIM: 0.8995
+
+==> Name PMGMamba, Epoch 21, previous PSNR = 23.9338, SSIM = 0.9078 in epoch 18
+Epoch: 21 ==> Elapsed time: 3.0287 Total loss: 0.0678 L1 Loss: 0.0584
+PSNR: 24.2891 SSIM: 0.9107
+
+==> Name PMGMamba, Epoch 22, previous PSNR = 24.2891, SSIM = 0.9107 in epoch 21
+Epoch: 22 ==> Elapsed time: 3.0191 Total loss: 0.0655 L1 Loss: 0.0565
+PSNR: 24.3220 SSIM: 0.9151
+
+==> Name PMGMamba, Epoch 23, previous PSNR = 24.3220, SSIM = 0.9151 in epoch 22
+Epoch: 23 ==> Elapsed time: 3.0214 Total loss: 0.0656 L1 Loss: 0.0564
+PSNR: 24.2435 SSIM: 0.9122
+
+==> Name PMGMamba, Epoch 24, previous PSNR = 24.3220, SSIM = 0.9151 in epoch 22
+Epoch: 24 ==> Elapsed time: 3.0340 Total loss: 0.0668 L1 Loss: 0.0578
+PSNR: 23.8001 SSIM: 0.9077
+
+==> Name PMGMamba, Epoch 25, previous PSNR = 24.3220, SSIM = 0.9151 in epoch 22
+Epoch: 25 ==> Elapsed time: 3.0284 Total loss: 0.0652 L1 Loss: 0.0562
+PSNR: 24.4160 SSIM: 0.9126
+
+==> Name PMGMamba, Epoch 26, previous PSNR = 24.4160, SSIM = 0.9126 in epoch 25
+Epoch: 26 ==> Elapsed time: 3.0306 Total loss: 0.0638 L1 Loss: 0.0550
+PSNR: 23.6264 SSIM: 0.9151
+
+==> Name PMGMamba, Epoch 27, previous PSNR = 24.4160, SSIM = 0.9126 in epoch 25
+Epoch: 27 ==> Elapsed time: 3.0330 Total loss: 0.0637 L1 Loss: 0.0550
+PSNR: 24.6459 SSIM: 0.9131
+
+==> Name PMGMamba, Epoch 28, previous PSNR = 24.6459, SSIM = 0.9131 in epoch 27
+Epoch: 28 ==> Elapsed time: 3.0300 Total loss: 0.0634 L1 Loss: 0.0548
+PSNR: 24.1662 SSIM: 0.9153
+
+==> Name PMGMamba, Epoch 29, previous PSNR = 24.6459, SSIM = 0.9131 in epoch 27
+Epoch: 29 ==> Elapsed time: 3.0269 Total loss: 0.0623 L1 Loss: 0.0538
+PSNR: 24.1166 SSIM: 0.9141
+
+==> Name PMGMamba, Epoch 30, previous PSNR = 24.6459, SSIM = 0.9131 in epoch 27
+Epoch: 30 ==> Elapsed time: 3.0291 Total loss: 0.0616 L1 Loss: 0.0533
+PSNR: 23.2879 SSIM: 0.9136
+
+==> Name PMGMamba, Epoch 31, previous PSNR = 24.6459, SSIM = 0.9131 in epoch 27
+Epoch: 31 ==> Elapsed time: 3.0281 Total loss: 0.0620 L1 Loss: 0.0536
+PSNR: 24.1685 SSIM: 0.9172
+
+==> Name PMGMamba, Epoch 32, previous PSNR = 24.6459, SSIM = 0.9131 in epoch 27
+Epoch: 32 ==> Elapsed time: 3.0262 Total loss: 0.0602 L1 Loss: 0.0520
+PSNR: 24.1764 SSIM: 0.9173
+
+==> Name PMGMamba, Epoch 33, previous PSNR = 24.6459, SSIM = 0.9131 in epoch 27
+Epoch: 33 ==> Elapsed time: 3.0275 Total loss: 0.0603 L1 Loss: 0.0521
+PSNR: 24.3786 SSIM: 0.9201
+
+==> Name PMGMamba, Epoch 34, previous PSNR = 24.6459, SSIM = 0.9131 in epoch 27
+Epoch: 34 ==> Elapsed time: 3.0271 Total loss: 0.0603 L1 Loss: 0.0521
+PSNR: 23.1612 SSIM: 0.9130
+
+==> Name PMGMamba, Epoch 35, previous PSNR = 24.6459, SSIM = 0.9131 in epoch 27
+Epoch: 35 ==> Elapsed time: 3.0303 Total loss: 0.0594 L1 Loss: 0.0514
+PSNR: 24.8376 SSIM: 0.9233
+
+==> Name PMGMamba, Epoch 36, previous PSNR = 24.8376, SSIM = 0.9233 in epoch 35
+Epoch: 36 ==> Elapsed time: 3.0218 Total loss: 0.0577 L1 Loss: 0.0498
+PSNR: 24.8166 SSIM: 0.9200
+
+==> Name PMGMamba, Epoch 37, previous PSNR = 24.8376, SSIM = 0.9233 in epoch 35
+Epoch: 37 ==> Elapsed time: 3.0228 Total loss: 0.0577 L1 Loss: 0.0499
+PSNR: 24.6594 SSIM: 0.9216
+
+==> Name PMGMamba, Epoch 38, previous PSNR = 24.8376, SSIM = 0.9233 in epoch 35
+Epoch: 38 ==> Elapsed time: 3.0242 Total loss: 0.0573 L1 Loss: 0.0495
+PSNR: 24.1748 SSIM: 0.9185
+
+==> Name PMGMamba, Epoch 39, previous PSNR = 24.8376, SSIM = 0.9233 in epoch 35
+Epoch: 39 ==> Elapsed time: 3.0254 Total loss: 0.0565 L1 Loss: 0.0488
+PSNR: 24.5079 SSIM: 0.9204
+
+==> Name PMGMamba, Epoch 40, previous PSNR = 24.8376, SSIM = 0.9233 in epoch 35
+Epoch: 40 ==> Elapsed time: 3.0276 Total loss: 0.0573 L1 Loss: 0.0495
+PSNR: 24.9424 SSIM: 0.9221
+
+==> Name PMGMamba, Epoch 41, previous PSNR = 24.9424, SSIM = 0.9221 in epoch 40
+Epoch: 41 ==> Elapsed time: 3.0264 Total loss: 0.0559 L1 Loss: 0.0482
+PSNR: 25.0704 SSIM: 0.9244
+
+==> Name PMGMamba, Epoch 42, previous PSNR = 25.0704, SSIM = 0.9244 in epoch 41
+Epoch: 42 ==> Elapsed time: 3.0256 Total loss: 0.0557 L1 Loss: 0.0481
+PSNR: 24.6868 SSIM: 0.9200
+
+==> Name PMGMamba, Epoch 43, previous PSNR = 25.0704, SSIM = 0.9244 in epoch 41
+Epoch: 43 ==> Elapsed time: 3.0258 Total loss: 0.0543 L1 Loss: 0.0468
+PSNR: 24.6890 SSIM: 0.9205
+
+==> Name PMGMamba, Epoch 44, previous PSNR = 25.0704, SSIM = 0.9244 in epoch 41
+Epoch: 44 ==> Elapsed time: 3.0209 Total loss: 0.0542 L1 Loss: 0.0468
+PSNR: 24.9390 SSIM: 0.9226
+
+==> Name PMGMamba, Epoch 45, previous PSNR = 25.0704, SSIM = 0.9244 in epoch 41
+Epoch: 45 ==> Elapsed time: 3.0292 Total loss: 0.0543 L1 Loss: 0.0469
+PSNR: 24.8607 SSIM: 0.9218
+
+==> Name PMGMamba, Epoch 46, previous PSNR = 25.0704, SSIM = 0.9244 in epoch 41
+Epoch: 46 ==> Elapsed time: 3.0321 Total loss: 0.0531 L1 Loss: 0.0458
+PSNR: 24.9020 SSIM: 0.9215
+
+==> Name PMGMamba, Epoch 47, previous PSNR = 25.0704, SSIM = 0.9244 in epoch 41
+Epoch: 47 ==> Elapsed time: 3.0250 Total loss: 0.0518 L1 Loss: 0.0447
+PSNR: 24.2009 SSIM: 0.9202
+
+==> Name PMGMamba, Epoch 48, previous PSNR = 25.0704, SSIM = 0.9244 in epoch 41
+Epoch: 48 ==> Elapsed time: 3.0409 Total loss: 0.0505 L1 Loss: 0.0435
+PSNR: 24.7671 SSIM: 0.9226
+
+==> Name PMGMamba, Epoch 49, previous PSNR = 25.0704, SSIM = 0.9244 in epoch 41
+Epoch: 49 ==> Elapsed time: 3.0363 Total loss: 0.0506 L1 Loss: 0.0436
+PSNR: 25.3199 SSIM: 0.9245
+
+==> Name PMGMamba, Epoch 50, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 50 ==> Elapsed time: 3.0444 Total loss: 0.0498 L1 Loss: 0.0429
+PSNR: 25.2551 SSIM: 0.9244
+
+==> Name PMGMamba, Epoch 51, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 51 ==> Elapsed time: 3.0467 Total loss: 0.0489 L1 Loss: 0.0420
+PSNR: 24.6157 SSIM: 0.9248
+
+==> Name PMGMamba, Epoch 52, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 52 ==> Elapsed time: 3.0461 Total loss: 0.0493 L1 Loss: 0.0424
+PSNR: 24.2944 SSIM: 0.9219
+
+==> Name PMGMamba, Epoch 53, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 53 ==> Elapsed time: 3.0406 Total loss: 0.0483 L1 Loss: 0.0416
+PSNR: 24.9446 SSIM: 0.9223
+
+==> Name PMGMamba, Epoch 54, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 54 ==> Elapsed time: 3.0442 Total loss: 0.0472 L1 Loss: 0.0405
+PSNR: 24.6947 SSIM: 0.9222
+
+==> Name PMGMamba, Epoch 55, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 55 ==> Elapsed time: 3.0457 Total loss: 0.0464 L1 Loss: 0.0398
+PSNR: 25.2958 SSIM: 0.9262
+
+==> Name PMGMamba, Epoch 56, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 56 ==> Elapsed time: 3.0476 Total loss: 0.0457 L1 Loss: 0.0393
+PSNR: 24.7254 SSIM: 0.9244
+
+==> Name PMGMamba, Epoch 57, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 57 ==> Elapsed time: 3.0522 Total loss: 0.0451 L1 Loss: 0.0387
+PSNR: 25.0346 SSIM: 0.9240
+
+==> Name PMGMamba, Epoch 58, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 58 ==> Elapsed time: 3.0509 Total loss: 0.0448 L1 Loss: 0.0385
+PSNR: 25.1543 SSIM: 0.9258
+
+==> Name PMGMamba, Epoch 59, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 59 ==> Elapsed time: 3.0439 Total loss: 0.0432 L1 Loss: 0.0370
+PSNR: 25.1167 SSIM: 0.9238
+
+==> Name PMGMamba, Epoch 60, previous PSNR = 25.3199, SSIM = 0.9245 in epoch 49
+Epoch: 60 ==> Elapsed time: 3.0303 Total loss: 0.0427 L1 Loss: 0.0367
+PSNR: 25.4834 SSIM: 0.9265
+
+==> Name PMGMamba, Epoch 61, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 61 ==> Elapsed time: 3.0293 Total loss: 0.0416 L1 Loss: 0.0357
+PSNR: 25.0351 SSIM: 0.9247
+
+==> Name PMGMamba, Epoch 62, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 62 ==> Elapsed time: 3.0322 Total loss: 0.0415 L1 Loss: 0.0356
+PSNR: 25.2614 SSIM: 0.9249
+
+==> Name PMGMamba, Epoch 63, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 63 ==> Elapsed time: 3.0349 Total loss: 0.0401 L1 Loss: 0.0343
+PSNR: 24.2119 SSIM: 0.9210
+
+==> Name PMGMamba, Epoch 64, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 64 ==> Elapsed time: 3.0362 Total loss: 0.0397 L1 Loss: 0.0341
+PSNR: 25.2906 SSIM: 0.9247
+
+==> Name PMGMamba, Epoch 65, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 65 ==> Elapsed time: 3.0276 Total loss: 0.0387 L1 Loss: 0.0331
+PSNR: 25.0613 SSIM: 0.9236
+
+==> Name PMGMamba, Epoch 66, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 66 ==> Elapsed time: 3.0231 Total loss: 0.0384 L1 Loss: 0.0329
+PSNR: 25.3870 SSIM: 0.9256
+
+==> Name PMGMamba, Epoch 67, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 67 ==> Elapsed time: 3.0300 Total loss: 0.0379 L1 Loss: 0.0324
+PSNR: 25.4058 SSIM: 0.9259
+
+==> Name PMGMamba, Epoch 68, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 68 ==> Elapsed time: 3.0291 Total loss: 0.0369 L1 Loss: 0.0316
+PSNR: 25.1330 SSIM: 0.9249
+
+==> Name PMGMamba, Epoch 69, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 69 ==> Elapsed time: 3.0324 Total loss: 0.0360 L1 Loss: 0.0308
+PSNR: 24.9872 SSIM: 0.9252
+
+==> Name PMGMamba, Epoch 70, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 70 ==> Elapsed time: 3.0299 Total loss: 0.0359 L1 Loss: 0.0307
+PSNR: 25.2731 SSIM: 0.9249
+
+==> Name PMGMamba, Epoch 71, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 71 ==> Elapsed time: 3.0296 Total loss: 0.0348 L1 Loss: 0.0298
+PSNR: 25.3379 SSIM: 0.9255
+
+==> Name PMGMamba, Epoch 72, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 72 ==> Elapsed time: 3.0341 Total loss: 0.0342 L1 Loss: 0.0292
+PSNR: 25.3005 SSIM: 0.9258
+
+==> Name PMGMamba, Epoch 73, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 73 ==> Elapsed time: 3.0236 Total loss: 0.0340 L1 Loss: 0.0291
+PSNR: 25.4001 SSIM: 0.9256
+
+==> Name PMGMamba, Epoch 74, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 74 ==> Elapsed time: 3.0252 Total loss: 0.0332 L1 Loss: 0.0285
+PSNR: 24.9794 SSIM: 0.9238
+
+==> Name PMGMamba, Epoch 75, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 75 ==> Elapsed time: 3.0279 Total loss: 0.0321 L1 Loss: 0.0275
+PSNR: 25.2404 SSIM: 0.9248
+
+==> Name PMGMamba, Epoch 76, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 76 ==> Elapsed time: 3.0324 Total loss: 0.0319 L1 Loss: 0.0273
+PSNR: 25.1035 SSIM: 0.9241
+
+==> Name PMGMamba, Epoch 77, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 77 ==> Elapsed time: 3.0284 Total loss: 0.0313 L1 Loss: 0.0268
+PSNR: 24.9607 SSIM: 0.9232
+
+==> Name PMGMamba, Epoch 78, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 78 ==> Elapsed time: 3.0311 Total loss: 0.0302 L1 Loss: 0.0259
+PSNR: 25.4461 SSIM: 0.9256
+
+==> Name PMGMamba, Epoch 79, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 79 ==> Elapsed time: 3.0283 Total loss: 0.0300 L1 Loss: 0.0257
+PSNR: 25.0465 SSIM: 0.9250
+
+==> Name PMGMamba, Epoch 80, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 80 ==> Elapsed time: 3.0279 Total loss: 0.0295 L1 Loss: 0.0253
+PSNR: 25.2747 SSIM: 0.9263
+
+==> Name PMGMamba, Epoch 81, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 81 ==> Elapsed time: 3.0242 Total loss: 0.0289 L1 Loss: 0.0247
+PSNR: 25.3246 SSIM: 0.9259
+
+==> Name PMGMamba, Epoch 82, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 82 ==> Elapsed time: 3.0297 Total loss: 0.0285 L1 Loss: 0.0243
+PSNR: 25.3172 SSIM: 0.9263
+
+==> Name PMGMamba, Epoch 83, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 83 ==> Elapsed time: 3.0271 Total loss: 0.0282 L1 Loss: 0.0241
+PSNR: 25.2982 SSIM: 0.9253
+
+==> Name PMGMamba, Epoch 84, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 84 ==> Elapsed time: 3.0268 Total loss: 0.0277 L1 Loss: 0.0237
+PSNR: 25.0640 SSIM: 0.9253
+
+==> Name PMGMamba, Epoch 85, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 85 ==> Elapsed time: 3.0290 Total loss: 0.0271 L1 Loss: 0.0232
+PSNR: 25.2317 SSIM: 0.9244
+
+==> Name PMGMamba, Epoch 86, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 86 ==> Elapsed time: 3.0371 Total loss: 0.0268 L1 Loss: 0.0229
+PSNR: 25.2252 SSIM: 0.9250
+
+==> Name PMGMamba, Epoch 87, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 87 ==> Elapsed time: 3.0341 Total loss: 0.0264 L1 Loss: 0.0226
+PSNR: 25.2029 SSIM: 0.9245
+
+==> Name PMGMamba, Epoch 88, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 88 ==> Elapsed time: 3.0285 Total loss: 0.0259 L1 Loss: 0.0221
+PSNR: 25.2020 SSIM: 0.9241
+
+==> Name PMGMamba, Epoch 89, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 89 ==> Elapsed time: 3.0289 Total loss: 0.0257 L1 Loss: 0.0220
+PSNR: 25.1532 SSIM: 0.9251
+
+==> Name PMGMamba, Epoch 90, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 90 ==> Elapsed time: 3.0287 Total loss: 0.0252 L1 Loss: 0.0215
+PSNR: 25.2162 SSIM: 0.9252
+
+==> Name PMGMamba, Epoch 91, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 91 ==> Elapsed time: 3.0295 Total loss: 0.0248 L1 Loss: 0.0211
+PSNR: 25.1121 SSIM: 0.9241
+
+==> Name PMGMamba, Epoch 92, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 92 ==> Elapsed time: 3.0252 Total loss: 0.0246 L1 Loss: 0.0210
+PSNR: 25.4008 SSIM: 0.9259
+
+==> Name PMGMamba, Epoch 93, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 93 ==> Elapsed time: 3.0374 Total loss: 0.0244 L1 Loss: 0.0208
+PSNR: 25.1991 SSIM: 0.9253
+
+==> Name PMGMamba, Epoch 94, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 94 ==> Elapsed time: 3.0277 Total loss: 0.0240 L1 Loss: 0.0205
+PSNR: 25.1869 SSIM: 0.9246
+
+==> Name PMGMamba, Epoch 95, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 95 ==> Elapsed time: 3.0284 Total loss: 0.0237 L1 Loss: 0.0202
+PSNR: 25.2779 SSIM: 0.9245
+
+==> Name PMGMamba, Epoch 96, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 96 ==> Elapsed time: 3.0273 Total loss: 0.0234 L1 Loss: 0.0199
+PSNR: 25.2064 SSIM: 0.9248
+
+==> Name PMGMamba, Epoch 97, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 97 ==> Elapsed time: 3.0311 Total loss: 0.0232 L1 Loss: 0.0197
+PSNR: 25.3224 SSIM: 0.9246
+
+==> Name PMGMamba, Epoch 98, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 98 ==> Elapsed time: 3.0289 Total loss: 0.0230 L1 Loss: 0.0196
+PSNR: 25.2478 SSIM: 0.9252
+
+==> Name PMGMamba, Epoch 99, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 99 ==> Elapsed time: 3.0320 Total loss: 0.0228 L1 Loss: 0.0194
+PSNR: 25.2057 SSIM: 0.9250
+
+==> Name PMGMamba, Epoch 100, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 100 ==> Elapsed time: 3.0384 Total loss: 0.0226 L1 Loss: 0.0192
+PSNR: 25.3630 SSIM: 0.9253
+
+==> Name PMGMamba, Epoch 101, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 101 ==> Elapsed time: 3.0329 Total loss: 0.0223 L1 Loss: 0.0190
+PSNR: 25.3837 SSIM: 0.9256
+
+==> Name PMGMamba, Epoch 102, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 102 ==> Elapsed time: 3.0322 Total loss: 0.0222 L1 Loss: 0.0189
+PSNR: 25.2273 SSIM: 0.9245
+
+==> Name PMGMamba, Epoch 103, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 103 ==> Elapsed time: 3.0333 Total loss: 0.0221 L1 Loss: 0.0188
+PSNR: 25.2683 SSIM: 0.9249
+
+==> Name PMGMamba, Epoch 104, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 104 ==> Elapsed time: 3.0327 Total loss: 0.0219 L1 Loss: 0.0187
+PSNR: 25.3016 SSIM: 0.9249
+
+==> Name PMGMamba, Epoch 105, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 105 ==> Elapsed time: 3.0302 Total loss: 0.0217 L1 Loss: 0.0185
+PSNR: 25.4185 SSIM: 0.9254
+
+==> Name PMGMamba, Epoch 106, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 106 ==> Elapsed time: 3.0307 Total loss: 0.0216 L1 Loss: 0.0184
+PSNR: 25.3679 SSIM: 0.9249
+
+==> Name PMGMamba, Epoch 107, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 107 ==> Elapsed time: 3.0229 Total loss: 0.0215 L1 Loss: 0.0183
+PSNR: 25.3818 SSIM: 0.9253
+
+==> Name PMGMamba, Epoch 108, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 108 ==> Elapsed time: 3.0347 Total loss: 0.0215 L1 Loss: 0.0183
+PSNR: 25.3292 SSIM: 0.9246
+
+==> Name PMGMamba, Epoch 109, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 109 ==> Elapsed time: 3.0290 Total loss: 0.0213 L1 Loss: 0.0181
+PSNR: 25.2335 SSIM: 0.9244
+
+==> Name PMGMamba, Epoch 110, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 110 ==> Elapsed time: 3.0371 Total loss: 0.0212 L1 Loss: 0.0180
+PSNR: 25.2734 SSIM: 0.9248
+
+==> Name PMGMamba, Epoch 111, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 111 ==> Elapsed time: 3.0284 Total loss: 0.0212 L1 Loss: 0.0180
+PSNR: 25.3853 SSIM: 0.9251
+
+==> Name PMGMamba, Epoch 112, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 112 ==> Elapsed time: 3.0284 Total loss: 0.0211 L1 Loss: 0.0179
+PSNR: 25.3259 SSIM: 0.9250
+
+==> Name PMGMamba, Epoch 113, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 113 ==> Elapsed time: 3.0329 Total loss: 0.0210 L1 Loss: 0.0179
+PSNR: 25.3613 SSIM: 0.9250
+
+==> Name PMGMamba, Epoch 114, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 114 ==> Elapsed time: 3.0295 Total loss: 0.0210 L1 Loss: 0.0179
+PSNR: 25.3113 SSIM: 0.9246
+
+==> Name PMGMamba, Epoch 115, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 115 ==> Elapsed time: 3.0279 Total loss: 0.0210 L1 Loss: 0.0178
+PSNR: 25.2815 SSIM: 0.9246
+
+==> Name PMGMamba, Epoch 116, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 116 ==> Elapsed time: 3.0270 Total loss: 0.0210 L1 Loss: 0.0178
+PSNR: 25.2861 SSIM: 0.9249
+
+==> Name PMGMamba, Epoch 117, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 117 ==> Elapsed time: 3.0369 Total loss: 0.0209 L1 Loss: 0.0177
+PSNR: 25.3775 SSIM: 0.9250
+
+==> Name PMGMamba, Epoch 118, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 118 ==> Elapsed time: 3.0267 Total loss: 0.0208 L1 Loss: 0.0177
+PSNR: 25.3186 SSIM: 0.9248
+
+==> Name PMGMamba, Epoch 119, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 119 ==> Elapsed time: 3.0241 Total loss: 0.0209 L1 Loss: 0.0177
+PSNR: 25.2541 SSIM: 0.9248
+
+==> Name PMGMamba, Epoch 120, previous PSNR = 25.4834, SSIM = 0.9265 in epoch 60
+Epoch: 120 ==> Elapsed time: 3.0277 Total loss: 0.0209 L1 Loss: 0.0177
+PSNR: 25.3589 SSIM: 0.9247
